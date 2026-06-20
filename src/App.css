@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+/* LIGHT MODE */
+.page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f2f4f8;
+  transition: 0.4s ease;
+}
+
+/* DARK MODE */
+.page.dark {
+  background: #0f172a;
+  color: white;
+}
+
+/* Card */
+.card {
+  width: 360px;
+  padding: 25px;
+  border-radius: 15px;
+  background: white;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  text-align: center;
+  transition: 0.4s ease;
+}
+
+/* Dark card */
+.page.dark .card {
+  background: #1e293b;
+  color: white;
+}
+
+/* Preview box */
+.preview {
+  width: 140px;
+  height: 140px;
+  margin: 15px auto;
+  border-radius: 12px;
+  border: 2px solid #333;
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  margin: 10px 0;
+}
+
+button {
+  padding: 7px 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #111;
+  color: white;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* Toggle button */
+.toggle {
+  background: #2563eb;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Top bar */
+.topBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+/* Palette */
+.palette {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.swatch {
+  width: 28px;
+  height: 28px;
+  border-radius: 5px;
+  cursor: pointer;
+  border: 1px solid #ccc;
+}
+
+/* Toast */
+.toast {
+  position: absolute;
+  top: 20px;
+  background: black;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
